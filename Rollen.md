@@ -1,2 +1,2 @@
 * Im Programm verankerte Funktionalitäten die für verschiedene Rollen freigegeben werden können.
-TODO: Alle funktionalitäten feingranular erfassen [Issue](url)
+TODO: Alle funktionalitäten feingranular erfassen [!Rollen](https://github.com/julikiller98/Kernbeisser-Gradle/issues/14) 
