@@ -7,4 +7,5 @@ nur eine weitere Abstraktion darstellen würde.
 * Obst und Gemüse berechnung [Wiki]()
 * Gebinde berechnung
 * Pfand berechnung
+* Bon speicherung pro Produkt: NettoPreis, Kernbeisser Nummer, MWst., Laden-Aufschlag, Solidaraufschlag, Lieferant, Reduktion, Menge, Packungsmenge und Aktions-Artikel 
   
