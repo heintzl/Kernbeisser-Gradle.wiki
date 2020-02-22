@@ -4,4 +4,7 @@
 nur eine weitere Abstraktion darstellen würde.
 * Rollenverteilung
   * [Rollen](Rollen)
+* Obst und Gemüse berechnung [Wiki]()
+* Gebinde berechnung
+* Pfand berechnung
   
