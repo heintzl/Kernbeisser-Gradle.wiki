@@ -3,4 +3,4 @@ Generisches Klassen-Diagramm - Klassennamen stammen aus der ersten Entwurfsphase
 
 ![Diagram 2020-03-01 13-23-49](https://user-images.githubusercontent.com/25566469/75625701-ee6a1700-5bc0-11ea-9440-55f350863332.png)
 
-Die Tabellenbezeichnungen entsporechen dem Stand der Software von Anfang Februar 2020. Abweichungen zum aktuellen Stand sind nicht ausgeschlossen.
+Die Tabellenbezeichnungen entsprechen dem Stand der Software von Anfang Februar 2020. Abweichungen zum aktuellen Stand sind nicht ausgeschlossen.
