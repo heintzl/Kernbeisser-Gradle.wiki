@@ -1568,3 +1568,6 @@
 </table>
 
 _Die Tabellenbezeichnungen entsprechen dem Stand der Software von Anfang Februar 2020. Abweichungen zum aktuellen Stand sind nicht ausgeschlossen._
+
+Die Tabelle wurde erstellt mit Jasperreports. Quelldateien hier:
+[JR_DBEntwurf.zip](https://github.com/julikiller98/Kernbeisser-Gradle/files/4271860/JR_DBEntwurf.zip)
