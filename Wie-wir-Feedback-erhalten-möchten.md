@@ -36,3 +36,6 @@ Zu guter Letzt noch ein Blick auf das, was gerade in Bearbeitung ist: https://gi
 
 Auch hier gibt es meistens eine **Muss/soll/kann** Klassifizierung. Gar nicht mehr so viel Muss, oder? :)
 
+Viel Spaß beim reinschnuppern in die neue Kassensoftware und viele Erfolgserlebnisse wünscht Euch euer Kernbeisser-Gradle Entwicklungsteam
+
+julikiller98, sruesch, blackdra-gon, legion47T und heintzl
