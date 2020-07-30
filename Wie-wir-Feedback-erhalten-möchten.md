@@ -5,7 +5,7 @@ Das Programm wird aktuell durch 5 Kernbeißer in deren Freizeit, neben Schule, U
 
 Wir freuen uns über alle Hinweise, die zu einem einfacher und intuitiver benutzbaren und stabiler laufenden Programm führen.
 Hierfür brauchen wir **mindestens** folgende Infos:
-* Programmversion (steht **{WO?}**): 
+* Programmversion (steht im Hauptmenü unter "Programmeinstellungen bearbeiten" => Eintrag DB_Version): 
 * Angemeldeter Nutzer (und, wenn bekannt, dessen Rolle(n)):
 * Betreffendes Fenster:
 * Was genau hast du gemacht, dass zu dem unerwünschten Verhalten geführt hat? Welchen Button hast du geklickt, welche Taste auf der Tastatur gedrückt?:
