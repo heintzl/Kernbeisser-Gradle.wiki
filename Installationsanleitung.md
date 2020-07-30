@@ -10,11 +10,15 @@ Diese wurden vor kurzem per Mail Kernbeißer-intern verteilt. Wer sie nicht hat,
 # Kernbeißer Software entpacken...
 Die Kernbeißer Software hat keine spezielle Installationsroutine. Sie kommt als zip-Datei und muss lediglich entpackt werden
 ## ... und einrichten
-Im Installationsverzeichnis gibt es eine Datei config.json. In dieser steht die Zeile 
-  <"DBAccess":{"Username":"Application","URL":"jdbc:mysql://localhost/kernbeisser"},>
+Im Installationsverzeichnis gibt es eine Datei config.json. In dieser steht die Zeile
+
+  `"DBAccess":{"Username":"Application","URL":"jdbc:mysql://localhost/kernbeisser"},`
+
 Diese ändern in 
-  <"DBAccess":{"Username":"Application","URL":"jdbc:mysql://localhost/kernbeisser","Password":"{geheim}"},>
-und statt {geheim} das Passwort des oben erstellten users "Application" eintragen. Je nach verwendetem Datenbanksystem muss u.U auch der URL geändert werden.
+
+  `"DBAccess":{"Username":"Application","URL":"jdbc:mysql://localhost/kernbeisser","Password":"{geheim}"},`
+
+und statt `{geheim}` das Passwort des oben in der Datenbank erstellten users "Application" eintragen. Je nach verwendetem Datenbanksystem muss u.U auch der URL geändert werden. _Hinweis: Das darf nur zum Testen so gemacht werden. Im Echtbetrieb steht das Passwort natürlich nicht lesbar an dieser Stelle..._
 # Der erste Start: Grundeinrichtung
 Im Installationsverzeichnis StarteKernbeisser.bat aufrufen. Beim ersten Start wird die Grundeinrichtung der Datenbank vorgenommen, dafür muss die Datei package.json aus den oben erwähnten Musterdaten ausgewählt werden, außerdem auf keinen Fall vergessen, einen Standard Admin zu erzeugen und sich das Passwort einzuprägen (es muss nicht stark sein, solange es nur ein Testlauf mit der Software ist...)
 Wenn die Daten eingelesen sind, kann mit dem Benutzernamen "admin" und dem eben vergebenen Passwort die erste Anmeldung erfolgen.
