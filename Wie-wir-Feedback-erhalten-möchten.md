@@ -13,7 +13,7 @@ Hierfür brauchen wir **mindestens** folgende Infos:
 
 Sehr hilfreich sind häufig auch Bildschirmfotos der betreffenden Fenster oder Probleme.
 
-Alles zusammen schickst du uns bitte als E-Mail an **{E-Mail}**
+Alles zusammen schickst du uns bitte als E-Mail an **kbtest0.1.0(punkt)posteo(punkt)de** -> aus (punkt) mach . Der Betreff sollte beginnen mit **Testergebnis: **
 
 Ein bisschen was zur *Testiquette*: Der Test von Software ist ein sehr wichtiger Vorgang, der für Tester\*innen (und später die Entwickler\*innen) manchmal etwas frustrierend sein kann. Wir möchten Euch bitten, euren Frust aus allen Rückmeldungen raus zu halten, auch wenn es manchmal vielleicht schwer fällt, wenn z.B. sich das Programm total widersinnig verhält oder scheinbar unnötige oder schwer beantwortbare Rückfragen an Euch von ganz offensichtlich völlig betriebsblinden Entwickler\*innen kommen. Und: Rechtschreibung und Softwareentwicklung stehen erfahrungsgemäß in direktem Widerspruch... (Hier sind alle Hinweise mehr als willkommen!)
  
