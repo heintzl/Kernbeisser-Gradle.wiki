@@ -8,7 +8,7 @@ Am Datenbankserver als Administrator anmelden, eine Datenbank (oder Schema) name
 # Musterdaten bekommen
 Diese wurden vor kurzem per Mail Kernbeißer-intern verteilt. Wer sie nicht hat, kennt evtl. jemanden, der jemanden kennt.
 # Kernbeißer Software entpacken...
-Die Kernbeißer Software hat keine spezielle Installationsroutine. Sie kommt als zip-Datei und muss lediglich entpackt werden
+Die Kernbeißer Software hat keine spezielle Installationsroutine. Sie kommt als 7z-Datei und muss lediglich entpackt werden
 ## ... und einrichten
 Im Installationsverzeichnis gibt es eine Datei config.json. In dieser steht die Zeile
 
