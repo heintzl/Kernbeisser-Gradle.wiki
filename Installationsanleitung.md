@@ -24,3 +24,5 @@ Im Installationsverzeichnis StarteKernbeisser.bat aufrufen. Beim ersten Start wi
 Wenn die Daten eingelesen sind, kann mit dem Benutzernamen "admin" und dem eben vergebenen Passwort die erste Anmeldung erfolgen.
 # Viel Spaß
 bei den ersten Gehversuchen mit der Software!
+# Optional: Kornkraft Katalog einlesen
+Nach der ersten Anmeldung kann optional noch der komplette Kornkraft Katalog eingelesen werden - z.B. für den Test von Gebindevorbestellungen. Hierzu den Menüpunkt "Programmeinstellungen bearbeiten" aufrufen und den Wert `UPDATE_CATALOG_FROM_INTERNET` von `false` auf `true` umstellen. Beim nächsten Start wird der Katalog aus dem Internet heruntergeladen (falls eine Verbindung besteht). Das kann einen Moment dauern. Danach ist der Katalog in der Datenbank hinterlegt und die Einstellung kann auf `false` zurück gesetzt werden.
