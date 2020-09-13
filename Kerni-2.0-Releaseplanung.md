@@ -15,7 +15,7 @@
 
 ### Automatische Tests:
 1) Kontobewegungen (Transaction) => 10 h
-2) Einkauf (ShoppingMaskController, Article, ShoppingItem, Purchase) => 10-infinity
+2) Einkauf (ShoppingMaskController, Article, ShoppingItem, Pay) => 10-infinity
 3) Rechte (Proxy) => 5 h
 
 => 25 h
