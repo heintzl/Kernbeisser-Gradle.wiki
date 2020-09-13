@@ -89,9 +89,9 @@ Vielen Dank für deine Mithilfe! Wir würden uns sehr freuen, wenn du uns dein F
 
 |   | Produkt                          | Barcode       | Ladennummer |
 |---|----------------------------------|---------------|-------------|
-| ![Barcode Muskatnuss](https://64.media.tumblr.com/a646e8e0a3dc1b5ff1b1115145003904/279316995a0bb7e0-b1/s250x400/ba748156b8659aba473f7fe6a7b165e2e0857b0e.gifv)  | Lebensbaum Muskatnuss, gemahlen  | 4012346157207 |             |
-| ![Barcode Kürbi-Aufstrich](https://64.media.tumblr.com/5855778a40464edf7cb06e9fc70f0d1c/279316995a0bb7e0-ff/s250x400/a08c17a1566012f37f341615cfd0fdf7fca7f26b.gifv)  | Zwergenwiese Kürbi Brotaufstrich | 4019736010289 |             |
-| ![Barcode Akazienhonig](https://64.media.tumblr.com/3f5a9832f1862a949602aa9d262941d7/279316995a0bb7e0-c9/s250x400/93fe34556a2e524afc9d0e988164274e442e7084.gifv)  | Akazienhonig                     | 4042167000062 |             |
-| ![Barcode Passata](https://64.media.tumblr.com/1a4c0e5cdb8fba4f8cbb95280e6acdce/279316995a0bb7e0-be/s250x400/5d6e96d7eca2be9b99e2974690ed523e68c0a60f.gifv)  | LaSelva Passata                  | 8018759000013 |             |
+| ![Barcode Muskatnuss](https://github.com/julikiller98/Kernbeisser-Gradle/blob/wiki-images/img/barcode_muskatnuss.gif)  | Lebensbaum Muskatnuss, gemahlen  | 4012346157207 |             |
+| ![Barcode Kürbi-Aufstrich](https://github.com/julikiller98/Kernbeisser-Gradle/blob/wiki-images/img/barcode_kuerbi.gif)  | Zwergenwiese Kürbi Brotaufstrich | 4019736010289 |             |
+| ![Barcode Akazienhonig](https://github.com/julikiller98/Kernbeisser-Gradle/blob/wiki-images/img/barcode_akazienhonig.gif)  | Akazienhonig                     | 4042167000062 |             |
+| ![Barcode Passata](https://github.com/julikiller98/Kernbeisser-Gradle/blob/wiki-images/img/barcode_passata.gif)  | LaSelva Passata                  | 8018759000013 |             |
 |   | FrischeCreme Paprika             | 4028332320135 |             |
 |   | Bananenchips                     |               | 1256        |
