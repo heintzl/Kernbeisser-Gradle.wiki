@@ -6,11 +6,14 @@ Es gibt die Möglichkeit, das Programm als Ladendienst oder als Selbsteinkäufer
 
 An den Laptop angeschlossen ist ein Barcode-Scanner. Die für die Probeeinkäufe benötigten Barcodes findest du auf der letzten Seite. Außerdem gibt es eine Seite mit Hinweisen, in der die Arbeitsschritte auch nochmal genauer erklärt werden. Dort kannst du nachgucken, falls du weitere Tipps benötigst. Falls du gewisse Aspekte nicht intuitiv findest, kannst du uns das gerne mitteilen.
 
+Der Laptop kann mit dem Pin _TODO_ entsperrt werden. Wenn das Kassenprogramm noch nicht gestartet ist, findest du links oben ein Symbol mit dem Namen _TODO_, über das das Kassenprogramm gestartet werden kann. Sei bitte geduldig, aktuell benötigt das noch einen Moment.
+
 Nachdem das Kassenprogramm gestartet wurde, wird gleich der erste Unterschied zu dem alten Programm offensichtlich: Es gibt nach wie vor ein Login, aber in dem neuen Programm hat jedes Kerni-Mitglied seinen eigenen Benutzernamen und sein eigenes Passwort. 
 Für diesen Testdurchlauf soll ein fiktiver Benutzer mit dem Benutzernamen _TODO_ und dem Passwort _TODO_ verwendet werden.
 
 Nach dem Anmelden öffnet sich das Hauptmenü, in dem man die Programmfunktionen sehen kann. Die wichtigsten Funktionen sind gleich oben: einen neuen Ladendienst beginnen (_Ladendienst → Einkauf starten_) oder einen Selbsteinkauf starten (_Benutzer → Selbsteinkauf_).
 
+Wenn du genug ausprobiert hast, dann melde dich bitte wieder ab und beende das Programm. Schließe dafür die offenen Fenster, um dich auszuloggen, bis das Programm komplett beendet wurde.
 
 ***
 
