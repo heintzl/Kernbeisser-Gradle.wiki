@@ -4,12 +4,12 @@ Die Einkäufe, die auf dem Laptop über das neue Kassenprogramm getätigt werden
 
 Es gibt die Möglichkeit, das Programm als Ladendienst oder als Selbsteinkäufer zu testen, je nachdem, welche Funktionalität du am häufigsten benutzt. Die Testeinkäufe sind für beide Abläufe gleich.
 
-An den Laptop angeschlossen ist ein Barcode-Scanner, die für die Probeeinkäufe benötigten Barcodes findest du auf der letzten Seite. Außerdem gibt es eine Seite mit Hinweisen, in der die Arbeitsschritte auch nochmal genauer erklärt werden.
+An den Laptop angeschlossen ist ein Barcode-Scanner. Die für die Probeeinkäufe benötigten Barcodes findest du auf der letzten Seite. Außerdem gibt es eine Seite mit Hinweisen, in der die Arbeitsschritte auch nochmal genauer erklärt werden. Dort kannst du nachgucken, falls du weitere Tipps benötigst. Falls du gewisse Aspekte nicht intuitiv findest, kannst du uns das gerne mitteilen.
 
 Nachdem das Kassenprogramm gestartet wurde, wird gleich der erste Unterschied zu dem alten Programm offensichtlich: Es gibt nach wie vor ein Login, aber in dem neuen Programm hat jedes Kerni-Mitglied seinen eigenen Benutzernamen und sein eigenes Passwort. 
-Für den aktuellen Testdurchlauf soll für das Login der Benutzername _TODO_ und das Passwort _TODO_ verwendet werden.
+Für diesen Testdurchlauf soll ein fiktiver Benutzer mit dem Benutzernamen _TODO_ und dem Passwort _TODO_ verwendet werden.
 
-Nach dem Einloggen öffnet sich das eigentliche Programm, in dem man die Hauptfunktionen sehen kann. Die wichtigsten Funktionen sind gleich oben: einen neuen Ladendienst beginnen (_Ladendienst → Einkauf starten_) oder einen Selbsteinkauf starten (_Benutzer → Selbsteinkauf_).
+Nach dem Anmelden öffnet sich das Hauptmenü, in dem man die Programmfunktionen sehen kann. Die wichtigsten Funktionen sind gleich oben: einen neuen Ladendienst beginnen (_Ladendienst → Einkauf starten_) oder einen Selbsteinkauf starten (_Benutzer → Selbsteinkauf_).
 
 
 ***
@@ -26,24 +26,24 @@ Sie möchte folgendes einkaufen:
 * 7,50€ an Backwaren
 * 2 mal die Ladennummer 9533 (FrischeCreme mediterran Kreta)
 * 1 mal die Ladennummer 9533 mit 50% Rabatt
-* 1 mal Zwergenwiese Kürbi Brotaufstrich 
+* 1 mal Zwergenwiese Kürbi Brotaufstrich (Barcodes sind auf der Extra-Seite)
 * 1 mal gemahlenen Muskatnuss
 * 4 mal Akazienhonig
 
-Ein weiterer Frischkäse kann nicht erfolgreich gescannt werden, sondern muss stattdessen über die Barcodesuche gefunden werden: Barcode 4028332320135. 
+Ein weiterer Frischkäse kann nicht erfolgreich gescannt werden, sondern muss stattdessen über die Barcodesuche gefunden werden: Barcode 4028332320135. (Bitte gebt die letzten fünf Stellen des Barcodes ein, an der Suchfunktion wird aktuell noch gearbeitet.)
 
 Oh je! Das Muskatnuss-Pulver sollte doch nicht gekauft werden! Bitte lösche dies wieder aus dem Einkaufswagen.
 
 Als letztes möchte Rosa noch 0,39€ Pfand zurück geben.
 
-Danach kann der Einkauf beendet werden (_Zur Kasse..._) und ein Kassenbon gedruckt werden. 
+Der Einkauf sollte nun 88,96 Euro kosten. Nun kann der Einkauf beendet werden (_Zur Kasse..._) und ein Kassenbon gedruckt werden. 
 **Achtung!** Der Laptop ist nicht an den Drucker angeschlossen und kann somit keine Bons drucken! Bitte speichere ihn stattdessen als PDF ab (Druckeinstellungen _Microsoft Print to PDF_ auswählen, unter Dokumente mit einem eindeutigen Namen, z.B. dem aktuellen Datum und Uhrzeit (2020-09-12-18-15.pdf) abspeichern).
 
 ________
 
 Als nächstes kommt Kunde John Doe an die Kasse und möchte gerne seinen Einkauf beginnen. Starte den Einkauf für John.
 
-Er möchte vorbestellte Gebinde kaufen, bitte rechne einmal ein Kornkraft-Gebinde mit der Lieferantennummer 29010 (Schoko-Hafer-Müsli) ab.
+Er möchte vorbestellte Gebinde kaufen. Bitte rechne einmal ein Kornkraft-Gebinde mit der Lieferantennummer 29010 (Schoko-Hafer-Müsli) ab. Das Müsli kommt ohne Kiste und benötigt deshalb kein Gebinde-Pfand.
 
 Er hat noch drei Mal Tomatenpassata von LaSelva zum Scannen dabei.
 
@@ -77,8 +77,8 @@ Vielen Dank für deine Mithilfe! Wir würden uns sehr freuen, wenn du uns dein F
 
 ## Einkauf:
 * Als erstes muss ein neuer Einkauf begonnen werden. Wähle dafür "_Einkauf starten_" und anschließend den Namen des Kunden aus.
-* Während du den Namen des Kunden auswählst, kannst du auch rausfinden, wie du eine weitere Person zum Ladendienst hinzufügen kannst? Klicke anschließend auf "_Einkauf für <Kunde> beginnen_".
-* Viele der Felder vom Einkauf sollten dir vom alten Programm bekannt vorkommen. Oben links kannst du auswählen, welche Art von Produkt hinzugefügt werden soll, z.B. Obst und Gemüse oder ein Ladenprodukt. Du kannst eingekaufte Produkte sowohl mit "Enter" zum Einkauf hinzufügen als auch mit dem kleinen Einkaufswagen-Symbol.
+* Während du den Namen des Kunden auswählst, kannst du auch rausfinden, wie du eine weitere Person zum Ladendienst hinzufügen kannst. Klicke anschließend auf "_Einkauf für <Kunde> beginnen_".
+* Viele der Felder vom Einkauf sollten dir vom alten Programm bekannt vorkommen. Oben links kannst du auswählen, welche Art von Produkt hinzugefügt werden soll, z.B. Obst und Gemüse oder ein Ladenprodukt. Du kannst eingekaufte Produkte sowohl mit "Enter"-Taste zum Einkauf hinzufügen als auch mit dem kleinen Einkaufswagen-Symbol.
 * Die gewohnten Kürzel zur Eingabe der Menge (F2, F3, etc.) funktionieren weiterhin.
 * Rabatte können in der Einkaufsmaske unten links ausgewählt werden.
 * Bei vorbestellten Gebinden muss unten unter "_Rabatt_" der Punkt "_Vorbestellung_" ausgewählt und die Lieferantennummer unter "_Lief.-Artikelnr._" eingetragen werden. 
