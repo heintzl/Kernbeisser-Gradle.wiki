@@ -50,7 +50,7 @@ Er möchte vorbestellte Gebinde kaufen. Bitte rechne einmal ein Kornkraft-Gebind
 
 Er hat noch drei Mal Tomatenpassata von LaSelva zum Scannen dabei.
 
-Außerdem hat er ein drei Flaschen Wein dabei. Das ist ein mal die Ladennummer 9591 und zwei mal 483.
+Außerdem hat er drei Flaschen Wein dabei. Das ist ein mal die Ladennummer 9591 und zwei mal 483.
 
 Zum besseren Transport würde John gerne eine leere Saftkiste mitnehmen, berechne ihm dafür 3,30€ extra Pfand.
 
