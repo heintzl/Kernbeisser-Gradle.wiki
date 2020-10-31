@@ -1,17 +1,23 @@
-# Stand: 13.09.2020
+# Stand: 31.10.2020
 ### Aufgabe, Dauer, "Product Owner"
-*  Einkauf (sowohl im Rahmen des Ladendienstes als auch bei Selbsteingabe) => 20 h Signe
-*  Selbsteinkaufsmaske (mit Übersichten zu Kontobewegungen und Einkäufen) => 0 h Signe
-*  Ladendienst => 1 h Signe
+#### Vollständig
+*  Einkauf (sowohl im Rahmen des Ladendienstes als auch bei Selbsteingabe) => Feature Complete Signe
+*  Selbsteinkaufsmaske (mit Übersichten zu Kontobewegungen und Einkäufen) => Feature Complete Signe
+*  Verwaltung der Lieferantendaten => Feature Complete Joachim
+*  Issues 18.08.20 (lange Liste...) => Done Signe
+#### Unvollständig oder unklar
+*  Artikeldaten-Verwaltung (einschl. Einlesen des Kornkraft-Katalogs) => Feature Complete? Johannes
+*  Ladendienst => Report Aufruf und Abschluss fehlt 4 h Signe
 *  Zugriffsrechteverwaltung => 1 h Joachim
 *  Verwaltung der Mitgliederdaten (einschl. Diensten) => 1 h Joachim
-*  Artikeldaten-Verwaltung (einschl. Einlesen des Kornkraft-Katalogs) => 15 h Johannes
-*  Verwaltung der Lieferantendaten => 0 h Joachim
 *  Einbindung von Aufschlagtabellen => 2 h Joachim
 *  Übertragungen von Überweisungen auf das Konto 1 h Joachim
-* Issues 18.08.20 (lange Liste...) => 5 h Signe
+#### Neue Punkte seit 13.09.:
+*  Aktionsartikelverwaltung => 7 h Joachim
+*  Produkt Etiketten nach Lieferung => 4 h Johannes
+*  Vorbestellungen Abhakliste => 8 h
 
-=> 45 h => 90 h
+=> 28 h => 56 h
 
 ### Automatische Tests:
 1) Kontobewegungen (Transaction) => 10 h
@@ -21,8 +27,9 @@
 => 25 h
 
 ### Meilensteine
-* 0.99beta Feature complete: 31.10. => bis dahin: Tester akquirieren
-* Automatische Tests complete: 30.11.
+* 0.99beta Feature complete: 31.10. => Termin ist verfehlt 
+* 0.99beta Feature complete: 21.11. => Tester für fertige Dinge zeitnah akquirieren
+* Automatische Tests complete: 30.11. => nicht voll realisierbar, da Software wesentliche testability requirements derzeit nicht erfüllt.
 * Version 2.0 (Code Freeze) : 15.12.
 * Deployment im Laden: 23.12.
 
