@@ -1,14 +1,16 @@
 ## D.Z. (2.2.2021)
 
+_Bereits erledigte Punkte sind kursiv gesetzt_
+
 ### Ladendienst
-- "Einkauf beginnen" Feld in der Startansicht des Ladendienstes sehr klein unten in der Leiste
+- _"Einkauf beginnen" Feld in der Startansicht des Ladendienstes sehr klein unten in der Leiste (=> nach oben geholt, Button vergrößert)_
 - Einkauf von Backwaren: Eintippen einer Backwarenposition und dann einer weiteren führt in einem sich öffnenden Fenster zur Anzeige des Betrags in Cent anstatt in Euro, was irritiert
 - Storno von Obst und Gemüse / Backwaren / Produkten führt zu einem Fehler, wenn schon eine Position im Einkaufwagen ist:
   - Position Obst und Gemüse mit Summe X
   - Storno (negativen Preis eingeben) eines Betrags B < x führt zu Anzeige = x – b (korrekt)
   - Storno eines Betrags B > x -> nichts passiert, aber weitere Eingaben werden auch nicht mit den Angezeigten Wert verrechnet, als würde die Position als gelöscht gelten.
   - Gilt auch für Produkte. Gleich oder mehr 
-- Die Funktionsknöpfe "+", "-" und "Müll" hinter Produkten im Warenkorb funktionieren, der Warenkorb aktualisiert sich jedoch nicht, sodass die Änderungen nicht sichtbar sind
+- _Die Funktionsknöpfe "+", "-" und "Müll" hinter Produkten im Warenkorb funktionieren, der Warenkorb aktualisiert sich jedoch nicht, sodass die Änderungen nicht sichtbar sind (Fehler ist behoben)_
 - Nach Abbrechen oder Beenden (kassieren) eines Einkaufs lande ich im "Menü", nicht im "Ladendienst-Menü"
 - Beim Eingeben eines Kornkraft-Gebindes mit loser Ware wird nicht ein Gebinde abgerechnet, sondern die Menge in g abgefragt. Wenn ich einen Sack 5 kg Haferflocken kaufe, sollte dieser automatisch ohne weitere Gewichtseingabe abgerechnet werden
 - Die "Preis"-Spalte müsste etwas standardmäßig größer gezogen werden, der Produktname dafür etwas kleiner
