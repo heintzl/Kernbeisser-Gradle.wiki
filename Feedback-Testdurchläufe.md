@@ -16,10 +16,10 @@ _Bereits erledigte Punkte sind kursiv gesetzt_
 - Die "Preis"-Spalte müsste etwas standardmäßig größer gezogen werden, der Produktname dafür etwas kleiner
 - Die Felder auf dem Abrechnungsbildschirm sind zu klein. Bon drucken, Abbrechen und Bezahlen sind die zentralen Funktionen dieses Bildschirms, während die Anzeige der Produktliste eher unwichtig ist (hat man ja schon vorher eingegeben). Es ist zwar konsistent gedacht, alle Buttons in derselben Größe an derselben Stelle anzuordnen, es wirkt hier aber unnötig fummelig. Lieber 3 große, gut sichtbare Funktionsknöpfe mitten auf dem Bildschirm, am besten sogar farblich abgehoben.
 - Bei "bon ausdrucken" ist gerade standardmäßig ein Haken gesetzt. Da sollte standardmäßig kein Haken gesetzt sein (kann auch an der gemerkten Präferenz von Frau Luxemburg liegen)
-- Es gibt aktuell 2 Bon-Formate (Andy und Standard), deren Unterschied ich nicht kenne. Werden beide Bedürfnisse durch die neue Software abgedeckt?
+- _Es gibt aktuell 2 Bon-Formate (Andy und Standard), deren Unterschied ich nicht kenne. Werden beide Bedürfnisse durch die neue Software abgedeckt? (=>Bisher nicht, der Andy-Bon wurde als nicht notwendig eingestuft. In späteren Versionen werden evtl. weitere Bonformate eingerichtet)_
 - Ich kann mehrere "Ladendienst-Menü"-Instanzen gleichzeitig aufhaben, den LD also mehrfach beginnen. Darf nur einer sein.
 - Die Felder "Einkauf abbrechen" und "alle Artikel löschen" sollten ein Warnfenster mit "Willste das wirklich?" auslösen, bevor es passiert
-- Im Kassenbon wird Pfand mit Mehrwertsteuer von 19 % ausgewiesen. Ist auf Pfand wirklich Mehrwertsteuer?
+- _Im Kassenbon wird Pfand mit Mehrwertsteuer von 19 % ausgewiesen. Ist auf Pfand wirklich Mehrwertsteuer? (-> Pfand hat MWSt. Der feste MWSt-Satz von 19% ist mit Vorstand und Buchhaltung abgestimmt)_
 
 ### Benutzerverwaltung
 - Diverse Felder sind, vermutlich wegen fehlender Berechtigung, nicht benutzbar, aber auch nicht ausgegraut
