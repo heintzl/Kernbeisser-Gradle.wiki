@@ -23,3 +23,28 @@ _Bereits erledigte Punkte sind ab angegebenem Datum kursiv gesetzt (In aktuellen
 
 ### Benutzerverwaltung
 - Diverse Felder sind, vermutlich wegen fehlender Berechtigung, nicht benutzbar, aber auch nicht ausgegraut
+
+
+
+# L.R. (Vorstand, 14.02.21)
+
+### Pfand ausleihen:
+- Bei zweifacher Eingabe kommt der Text wie auch bei den anderen Produkten - bei der ausgabe auf welchen Preis er gesetzt wird, fehlt aber das Komma (statt 60,00€ steht dort 6000)
+- Pfand kann als Position nicht gelöscht werden
+
+### Pfand zurück
+- Hier fehlt die Logik der zweifachen Eingabe. Das Verhalten bei mehrfacher eingabe ist m.M.n. komplett unklar, ab und zu wird es überschrieben, ab und zu nicht.
+- Position kann nicht gelöscht werden (s.o.)
+
+### Guthaben:
+- Guthaben überweisen wirkt sich nicht auf das eigene Guthaben aus - ich habe nicht geprüft oder das Guthaben des anderen Accounts erhöht wurde. Der Punkt ist aber m.M.n. kritisch.
+
+### Thema Sichtbarkeit:
+- in der Benutzerverwaltung: Zwar kann ich als normaler Nutzer nichts ändern, ich sehe aber alle user und alle Guthaben (v.a. letzteres sehe ich kritisch)
+- Bei Nutzergruppe wechseln sehe ich auch als normaler User alle anderen und ihre jeweiligen Soli-Zuschläge (v.a. letzteres sehe ich kritisch)
+  - Der Wechsel der Nutzergruppen ist gut gelöst!
+
+### Sonstiges:
+- Der eigene Solidaritätszuschlag sollte in der Menü-Ansicht & auf der Einkaufen-Seite visualisiert sein
+- In der Menü-Ansicht sehe ich alle meine Daten wie telefon & Anschrift, hier sollten die eigenen Daten daher auch editiert werden können. (oder es sollte zumindest eine verknüpfung geben)
+- Das Konzept die Berechtigungen im Json abzuspeichern finde ich sehr gut! Hier müssen wir die Default-Einstellung aber sehr sicher abspeichern da man m.M.n. automatisch irgendwohin klickt und damit direkt etwas ändert
