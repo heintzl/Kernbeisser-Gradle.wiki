@@ -18,8 +18,10 @@ Project Structure -> Artifacts -> Add -> jar -> From Modules with Dependencies
 - Manifest Ordner auswählen: "(ProjectFolder)\src\main\resources\META-INF"
 - Ok
 - Nun auf kernbeisser.jar gehen META-INF ordner auswählen und die src/main/resources/META-INF/persistence.xml mit dem kleinen Plus hinzufügen.
-- Dann noch neben dem META-INF Ordner in der Jar die src/main/resources/log4j2.properties Datei hinzufügen.
-- Schließlich noch mit dem Plus "directory content" den production ordner hinzufügen.
+- Dann noch neben dem META-INF Ordner in der Jar die src/main/resources/log4j2.properties und ~/jasperreports.extension.properties Datei enhinzufügen.
+- Ebenfalls neben dem META-INF Ordner einen Ornder "fonts" hinzufügen und mit dem Plus "directory content" den Inhalt des Ordners src/main/resources/fonts hineinpacken
+- Im root einen Ornder "reprots" hinzufügen mit dem Inhalt des Ordners reports 
+- Schließlich noch der root den Inhalt des production ordner hinzufügen.
 - Apply, bauen und fertig.
 
 Artifact Root:
