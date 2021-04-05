@@ -11,15 +11,15 @@
 3. Die Benutzergruppe ist Trägerin des Guthabens. Sie hat keine eigene Bezeichnung sondern wird einfach durch die zugeordneten Mitglieder identifiziert
 4. Alle Transaktionen (Einzahlungen, Einkäufe, interne Überweisungen) werden zur Zeit von Person zu Person verbucht. Einkauf: von Person zu Konto Kernbeißer, Einzahlung auf das Guthaben: Konto Kernbeißer zu Person, interne Überweisung: Person zu Person. Der Transaktionsbetrag fließt dabei von Benutzergruppe zu Benutzergruppe. Das muss noch überarbeitet werden, s.u.
 5. Wenn eine Person die Benutzergruppe wechselt: 
-  a. Erfolgt durch Änderung der der Person zugeordneten Benutzergruppe
-  b. Beim Wechsel verbleibt das Guthaben bei der Benutzergruppe, es sei denn, die wechselnde Person war allein in ihrer Gruppe, dann wird das Guthaben auf die neue Gruppe übertragen. Soll der Guthabenstand beim Wechsel aufgeteilt werden, kann dies durch eine entsprechende Überweisung vor oder nach dem Wechsel geschehen
-  c.  Niemand kann mit „Konto Kernbeißer“ in einer Benutzergruppe sein
+>   * Erfolgt das durch Änderung der der Person zugeordneten Benutzergruppe
+>   * Beim Wechsel verbleibt das Guthaben bei der Benutzergruppe, es sei denn, die wechselnde Person war allein in ihrer Gruppe, dann wird das Guthaben auf die neue Gruppe übertragen. Soll der Guthabenstand beim Wechsel aufgeteilt werden, kann dies durch eine entsprechende Überweisung vor oder nach dem Wechsel geschehen
+>   *  Niemand kann mit „Konto Kernbeißer“ in einer Benutzergruppe sein
 ### Daraus folgt:
 * Der „Kontoauszug“ vom „Konto Kernbeißer“ entspricht den Einkäufen der Mitglieder abzüglich der im Programm verbuchten Guthabeneinzahlungen und ggf. Sonderzahlungen (z.B. durch Auszahlung von eingereichten Belegen auf das Guthaben oder Rückvergütungen)
 * Der Kontoauszug einer Person ist zur Zeit nicht sinnvoll abbildbar, da die Transaktionen (also Buchungen) nur anhand der Person ausgewählt werden können, aber das Konto eigentlich von mehreren Personen verwendet wird. Der Kontostand laut Auszug entspricht daher nicht unbedingt dem im Programm angezeigten Guthaben, das aus der Benutzergruppe der Person ausgelesen wird, denn andere Gruppenmitglieder können ja auch Einzahlungen oder Einkäufe tätigen (TODO!)
 * Die Rückvergütung könnte so abgebildet werden: Die Rückvergütung wird pro Person berechnet, indem alle Einkaufs-Transaktionen dieser Person im Geschäftsjahr berücksichtigt werden. Die Gutschrift landet dann auf dem Benutzerkonto, dem die Person zum Zeitpunkt der Gutschrift zugeordnet ist. 
-+ Vorteil: Die Rückvergütung erfolgt personenscharf. 
-= Ambivalent: Wenn eine Person im Geschäftsjahr den ganzen Einkauf für die WG gemacht hat und sich zum Zeitpunkt der Rückvergütung in einer anderen Benutzergruppe befindet, profitiert sie allein vom Konsum ihrer WG-GenossInnen. Aber die hätten ja auch mal einkaufen gehen können, oder? Wenn die WG das doof findet, kann sie es persönlich mit der Person aushandeln. Auf jeden Fall muss sich Sabine darum nicht mehr kümmern. Es ist ja eigentlich auch wirklich nicht das Problem von Kernbeißer, wer sich mit wem in welcher WG gerade zofft!
+> + Vorteil: Die Rückvergütung erfolgt personenscharf. 
+> + Ambivalent: Wenn eine Person im Geschäftsjahr den ganzen Einkauf für die WG gemacht hat und sich zum Zeitpunkt der Rückvergütung in einer anderen Benutzergruppe befindet, profitiert sie allein vom Konsum ihrer WG-GenossInnen. Aber die hätten ja auch mal einkaufen gehen können, oder? Wenn die WG das doof findet, kann sie es persönlich mit der Person aushandeln. Auf jeden Fall muss sich Sabine darum nicht mehr kümmern. Es ist ja eigentlich auch wirklich nicht das Problem von Kernbeißer, wer sich mit wem in welcher WG gerade zofft!
 # Vorschlag für‘s Release
 1.-3. Wie oben unter Derzeitiger Entwicklungsstand
 
