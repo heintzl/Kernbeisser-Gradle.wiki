@@ -47,7 +47,7 @@ _Bereits erledigte Punkte sind ab angegebenem Datum kursiv gesetzt (In aktuellen
 
 ### Sonstiges:
 - _Der eigene Solidaritätszuschlag sollte in der Menü-Ansicht & auf der Einkaufen-Seite visualisiert sein (ergänzt 21.3.)_
-- In der Menü-Ansicht sehe ich alle meine Daten wie telefon & Anschrift, hier sollten die eigenen Daten daher auch editiert werden können. (oder es sollte zumindest eine verknüpfung geben)
+- _In der Menü-Ansicht sehe ich alle meine Daten wie telefon & Anschrift, hier sollten die eigenen Daten daher auch editiert werden können. (oder es sollte zumindest eine verknüpfung geben) (umgestellt, 28.3.)_
 - Das Konzept die Berechtigungen im Json abzuspeichern finde ich sehr gut! Hier müssen wir die Default-Einstellung aber sehr sicher abspeichern da man m.M.n. automatisch irgendwohin klickt und damit direkt etwas ändert
 
 
