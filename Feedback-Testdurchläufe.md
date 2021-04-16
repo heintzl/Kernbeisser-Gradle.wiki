@@ -102,7 +102,7 @@ Version 0.99.44 vom 2021-03-21, A.B. (Aufsichtsrat)
 - Wechsel des VS bzw. AR: Wenn die Besetzung der Gremien (nach einer GV) wechselt, müssen die Rechte – vielleicht gegenseitig – geändert werden.
 - Baustellen: Neben der Liste der ehrenamtlichen Dienste (Jobs) sind auch ... noch ausbaubar.
 
-## Kommentare (gekürzt)
+## Kommentare
 - Den Namen unserer Genossenschaft schreibt man mit ß.
 - 961 2021-05-21 15:39 100 Etiketten.pdf: Diese Datei ist irgendwann als Ausgabe gewünscht worden, blieb aber leer.
 - 33.774 2021-03-22 09:12 101#KernbeisserBuchhaltungBonUebersicht\_11\_12.pdf: Eigentlich gehört dieser Beleg zur Nummer\_206# – hatte aber keinen Zeitstempel. Als Fehler ist hier anzusehen, dass die niedrige MWST-Klasse mit “8%” ausgewiesen wird. In den Programmeinstellungen hatte ich vorher auf “8,5%” (!) umgestellt weil tatsächlich auch solche MWST-Sätze üblich waren und wieder werden können.
