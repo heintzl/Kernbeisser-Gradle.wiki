@@ -97,6 +97,27 @@ _Bereits erledigte Punkte sind ab angegebenem Datum kursiv gesetzt (In aktuellen
 
 Version 0.99.44 vom 2021-03-21, A.B. (Aufsichtsrat)
 
+## Einsortierung der Kommentare
+- (a) Problem im finanziellen Ablauf
+- (b) Missbrauchsmöglichkeit
+- (c) Datenschutz
+- (d) Rollenmodell und Einkaufsgruppen
+
+#### Wichtig/Dringend
+102, 107 (b, d), 110 (b), 113 (b, d), 115 (b, d), 117 (a, b), 124 (a), 125 (a), 126/139/141 (a), 131, 140 (c), 142 (a), 144 (d), 146 (a, d), 163 (a, b), 165 (b), 167 (a, b), 168 (a), 174 (a), 185, 186, 187, 188, 196 (b, d), 196-2 (Nummer doppelt vergeben), 198/199/204 (a), 206, 207
+
+#### Wichtig/Nicht dringend
+101, 106 (d), 107 (d), 114 (d), 122, 123 (c), 128 (c), 157 (b, d), 158 (d), 162, 166, 172 (d), 173 (d), 176, 189 (d), 191-194, 197, 200-203
+
+#### Nicht wichtig/Dringend
+100, 130, 136-138, 150-152, 154, 156, 177, 178/179/180, 183, 205
+
+#### Nicht wichtig/Nicht dringend
+99, 103, 104, 105, 108, 109, 111, 112, 116, 118, 132, 133, 134, 135, 147, 148, 149, 150, 153, 155, 163, 169, 184
+
+#### Unklar
+143, 178
+
 ## Generell
 - Umsätze des Vorjahres bitte persönlich je Mitglied und nicht für Einkaufsgruppe: Für den Fall von Rückerstattungen auf Basis des Vorjahresumsatzes muss für jedes einzelne Mitglied ein Betrag existieren. Der Umsatz der gesamten Einkaufsgruppe ist hierfür zu pauschal. 
 - Wechsel des VS bzw. AR: Wenn die Besetzung der Gremien (nach einer GV) wechselt, müssen die Rechte – vielleicht gegenseitig – geändert werden.
