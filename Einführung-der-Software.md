@@ -4,6 +4,10 @@ Checkliste und Ablauf für die Einführung des ersten Release der neuen Kassenso
 
 1. Mitgliederliste und Rollen prüfen und freigeben (Vorstand)
 2. Rollen und Berechtigungen prüfen und freigeben (Vorstand)
+3. Formeller Beschluss auf Vorstandssitzung zur Einführung der neuen Kassensoftware fassen (Vorstand)
+
+# Kommunikation
+1. Neue Kassensoftware und Zeitplan über Listi und KB-Info ankündigen.
 
 # Schulung
 
