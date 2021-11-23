@@ -8,6 +8,7 @@ Checkliste und Ablauf für die Einführung des ersten Release der neuen Kassenso
 
 # Kommunikation
 1. Neue Kassensoftware und Zeitplan über Listi und KB-Info ankündigen.
+2. Aushang im Laden und am Ladenrechner machen (Wo kriege ich Infos? Hilfe? etc.)
 
 # Schulung
 
