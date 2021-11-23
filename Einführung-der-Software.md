@@ -1,4 +1,6 @@
 Checkliste und Ablauf für die Einführung des ersten Release der neuen Kassensoftware
+# Migration der Daten
+
 
 # Formelles
 
