@@ -7,8 +7,8 @@ Checkliste und Ablauf für die Einführung des ersten Release der neuen Kassenso
 3. Formeller Beschluss auf Vorstandssitzung zur Einführung der neuen Kassensoftware fassen (Vorstand)
 
 # Kommunikation
-1. Neue Kassensoftware und Zeitplan über Listi und KB-Info ankündigen.
-2. Aushang im Laden und am Ladenrechner machen (Wo kriege ich Infos? Hilfe? etc.)
+1. Neue Kassensoftware und Zeitplan über Listi und KB-Info ankündigen. (IT-Gruppe)
+2. Aushang im Laden und am Ladenrechner machen: Wo kriege ich Infos? Hilfe? etc. (?)
 
 # Schulung
 
