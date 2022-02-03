@@ -27,3 +27,10 @@ Zusätzliche Ideen:
 * Intensiv-Schulung für Sabine, Andrea, Renate und Janine mit Johannes
 * FAQ verfassen
 * Quiz/Chatbot als Online Self Assessment
+
+# Tipps und Tricks
+Ggf. schicken wir zum Start der Software nochmal kleinere Tipps rum, die einem das Leben leichter machen. Hier eine erste Sammlung:
+* Schriftgrößer für sich selbst einstellen
+* Tastaturkürzel
+* Mehrere Einkäufe parallel
+* …
