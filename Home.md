@@ -27,7 +27,7 @@ Editor -> GUI Designer -> Generate GUI into: von "Binary class files" auf "Java 
 - Anschließend die Software zunächst mit idea bauen (Build -> Build Project CTRL+F9). Wenn dieser Schritt vergessen wird,
 fehlen im Build anschließend das UI! 
 - Das eigentliche Production Build wird mit gradle erstellt. Hierfür muss lediglich
-der Befehl shadowJar-Job in build.gradle ausgeführt werden. Das fertige Build findet sich anschließend im Ordner libs.
+der shadowJar-Job in build.gradle ausgeführt werden. Das fertige Build findet sich anschließend im Ordner libs.
 - Das GUI Designer Setting muss anschließend für die weitere Entwicklung wieder auf "Binary class files" umgestellt werden,
 da der GUI source code nicht in der Quellcode-Verwaltung gespeichert sein sollte, um die Sourcen übersichtlich zu halten.
 Lediglich für major releases wird ein branch erstellt, der die GUI-sourcen enthält, so dass dieser branch ggf. ohne intellij-
