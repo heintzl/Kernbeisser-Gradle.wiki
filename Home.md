@@ -19,7 +19,7 @@ Kernbeisser-Gradle URL und den Ordner wo das Projekt erstellt werden soll eingeb
 
 Die config.json aus dem production-Ordner in das root-Verzeichnis des Projektes kopieren und den dbAccess 
 korrekt ausfüllen (mindestens url, username und passwort - encoding wird vom Programm automatisch auf UTF-8 gesetzt).
-Nun ist es möglich die kernbeisser.Main Funktion auszuführen(JDK 8).
+Nun ist es möglich die kernbeisser.Main Funktion auszuführen (JDK 8).
 
 ## Erstellen eines Production Build mit idea
 - Zunächst muss der java code des Intellij-idea-GUI-Designer erstellt werden. Hierfür muss in idea das Setting 
