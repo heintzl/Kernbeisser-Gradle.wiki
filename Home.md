@@ -1,30 +1,37 @@
-Welcome to the Kernbeisser-Gradle wiki!
+Willkommen beim Kernbeisser-Gradle wiki!
+
+Hier findet sich alles mögliche an Information und Dokumentation zum Projekt - das wichtigste zuerst...
 ## Installation der Kernbeißer-Software
-Für den Betrieb erforderliche Programme:
-1. Java JDK 1.8, z.B.
+1. Installation von Java JDK 1.8, z.B.
    + für Debian-Linux:  
    `sudo apt update`  
    `sudo apt-get install openjdk-8-jrk`
    + für Windows: Links auf https://github.com/ojdkbuild/ojdkbuild folgen
-2. MariaDB, z.B.:
+
+2. Installation von MariaDB, z.B.:
    + für Debian-Linux:  
    `sudo apt update`  
    `sudo apt install mariadb-server`  
    `sudo mysql_secure_installation`
    + für Windows: Links auf https://mariadb.com/de/downloads/ folgen
+
 3. Download des aktuellen Release der Kernbeißer-Software hier: https://github.com/julikiller98/Kernbeisser-Gradle/releases (s. unter Assets: kernbeisser_vXXX.tar.gz)
 Das Paket enthält neben dem Java Build (meistens) auch eine Demo-Datenbank als .sql-Datei, die in die MariaDB eingespielt werden kann
 (Achtung: Bereits vorhandene Versionen der Datenbank werden gelöscht!)
    + Linux Konsole: `sudo mysql -u root -p < kernbeisser_demo.sql`
    + Windows Konsole: `"%ProgramFiles%\MariaDB 10.{X}\bin\mysql" -u root -p < kernbeisser_demo.sql`
+
 4. Anschließend die mysql-Konsole öffnen einen Applikations-Benutzer erstellen und Benutzerrechte vergeben mit:  
 `sudo mysql -u root -p` bzw. `"%ProgramFiles%\MariaDB 10.{X}\bin\mysql" -u root -p`  
 `MariaDB [(none)]> create user 'Application'@'localhost' identified by 'meinSupersicheresPasswort';`  
 `MariaDB [(none)]> grant all on kernbeisser_demo.* to 'Application'@'localhost';`
+
 5. Die Software in ein beliebiges Verzeichnis entpacken, unter Linux muss evtl. das Startskript als "Ausführbar" gekennzeichnet werden:  
 `sudo chmod +x kernbeisser.sh`
+
 6. Passwort des Applikations-Benutzers in `config.json` einstellen:  
 `"password": "meinSupersicheresPasswort",`
+
 7. Starten der Software aus dem Verzeichnis:
    + Linux: `./kernbeisser.sh eingeben oder über einen Launcher starten`
    + Windows: `StarteKernbeisser.bat` ausführen
@@ -33,7 +40,7 @@ Das Paket enthält neben dem Java Build (meistens) auch eine Demo-Datenbank als 
 
 _(IntelliJ Idea sollte als Entwicklungsumgebung eingesetzt werden, da die meisten Views mit dem IntelliJ GUI-Designer erstellt wurden)_
 
-Schritte 1-4 der Installationsanleitung oben ausführen
+Schritte 1-4 der Installationsanleitung oben ausführen.
 
 Nun kann man bei Intellij IDEA auf File->New->Project from Version Control->Git gehen, und dort die
 Kernbeisser-Gradle URL und den Ordner eingeben, in dem das Projekt erstellt werden soll.
